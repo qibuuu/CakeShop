@@ -1,0 +1,22 @@
+package com.cakeshop.dto.request;
+
+import jakarta.validation.constraints.*;
+import lombok.*;
+
+@Data @NoArgsConstructor @AllArgsConstructor
+public class RegisterRequest {
+    @NotBlank(message = "Email không được để trống")
+    @Email(message = "Email không đúng định dạng")
+    private String email;
+
+    @NotBlank(message = "Mật khẩu không được để trống")
+    @Size(min = 8, message = "Mật khẩu phải có ít nhất 8 ký tự")
+    private String password;
+
+    @NotBlank(message = "Họ tên không được để trống")
+    @Size(max = 100)
+    private String fullName;
+
+    @Pattern(regexp = "^(0|\\+84)[3-9][0-9]{8}$", message = "Số điện thoại không hợp lệ")
+    private String phone;
+}

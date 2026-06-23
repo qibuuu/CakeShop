@@ -1,0 +1,256 @@
+/* ===== Account Settings Page ===== */
+.account-page {
+  padding-top: 3rem;
+  padding-bottom: 5rem;
+}
+
+.account-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+}
+
+/* Sidebar Nav */
+.account-sidebar {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--color-neutral-100);
+  padding: 2rem 1.5rem;
+  height: fit-content;
+  box-shadow: var(--shadow-sm);
+}
+
+.user-profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-neutral-100);
+  margin-bottom: 1.5rem;
+}
+
+.profile-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--color-primary-500);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.user-profile-summary h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-neutral-800);
+}
+
+.user-profile-summary p {
+  font-size: 0.8rem;
+  color: var(--color-neutral-400);
+}
+
+.account-tabs-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tab-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 10px 14px;
+  border-radius: var(--border-radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-neutral-600);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-nav-btn:hover {
+  background: var(--color-primary-50);
+  color: var(--color-primary-600);
+}
+
+.tab-nav-btn.active {
+  background: var(--color-primary-500);
+  color: white;
+}
+
+/* Content Area Card */
+.account-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.account-card {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--color-neutral-100);
+  padding: 3rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.account-card h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--color-neutral-900);
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-neutral-400);
+  margin-top: 0.2rem;
+  margin-bottom: 2rem;
+}
+
+.profile-form,
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 500px;
+}
+
+/* Address book */
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-neutral-100);
+  padding-bottom: 1.5rem;
+}
+
+.card-header-row .card-subtitle {
+  margin-bottom: 0;
+}
+
+.address-form-box {
+  background: var(--color-neutral-50);
+  padding: 2rem;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-neutral-150);
+  margin-bottom: 2rem;
+}
+
+.address-form-box h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-neutral-600);
+}
+
+.addresses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.address-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-neutral-200);
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.address-item.default {
+  border-color: var(--color-primary-400);
+  background: var(--color-primary-20);
+}
+
+.address-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.address-header .name {
+  font-weight: 700;
+  color: var(--color-neutral-800);
+}
+
+.address-header .phone {
+  font-size: 0.85rem;
+  color: var(--color-neutral-500);
+}
+
+.default-badge {
+  background: var(--color-primary-500);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--border-radius-full);
+}
+
+.address-text {
+  font-size: 0.85rem;
+  color: var(--color-neutral-600);
+  line-height: 1.4;
+}
+
+.address-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.empty-text {
+  color: var(--color-neutral-400);
+  font-size: 0.95rem;
+  font-style: italic;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+  .form-row-2,
+  .form-row-3 {
+    grid-template-columns: 1fr;
+  }
+}

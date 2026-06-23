@@ -1,0 +1,29 @@
+/* ===== Admin Reviews View ===== */
+.admin-reviews-view {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.user-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.user-cell span {
+  font-size: 0.75rem;
+  color: var(--color-neutral-400);
+}
+
+.rating-stars-cell {
+  color: var(--color-amber-500);
+  font-size: 0.95rem;
+}
+
+.comment-text-cell {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--color-neutral-600);
+  max-width: 300px;
+}

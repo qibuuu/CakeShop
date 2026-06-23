@@ -1,0 +1,151 @@
+/* ===== Admin Products View ===== */
+.admin-products-view {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.view-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-header-row h1 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--color-neutral-900);
+}
+
+.view-header-row p {
+  font-size: 0.85rem;
+  color: var(--color-neutral-400);
+  margin-top: 0.2rem;
+}
+
+/* Card table */
+.admin-table-card {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--color-neutral-150);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-table th {
+  background: var(--color-neutral-50);
+  padding: 1rem 1.25rem;
+  font-weight: 800;
+  color: var(--color-neutral-800);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.admin-table td {
+  padding: 1rem 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-neutral-600);
+  border-bottom: 1px solid var(--color-neutral-100);
+  vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.table-thumbnail {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--color-neutral-200);
+}
+
+.table-price {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-price .current {
+  font-weight: 700;
+  color: var(--color-neutral-800);
+}
+
+.table-price .old {
+  font-size: 0.75rem;
+  text-decoration: line-through;
+  color: var(--color-neutral-400);
+}
+
+/* Stock Update Inline */
+.stock-update-form {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.stock-inline-input {
+  width: 70px !important;
+  height: 30px !important;
+  padding: 2px 8px !important;
+  font-size: 0.8rem !important;
+}
+
+.stock-display {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Modals */
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 5, 16, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.admin-modal-card {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  width: 100%;
+  max-width: 550px;
+  box-shadow: var(--shadow-2xl);
+  overflow: hidden;
+  animation: scaleIn 0.25s ease;
+}
+
+.admin-modal-form {
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@keyframes scaleIn {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

@@ -1,0 +1,34 @@
+# Target build directories
+target/
+**/target/
+dist/
+**/dist/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Local uploads and temporary files
+uploads/
+**/uploads/
+*.log
+*.tmp
+
+# IDE / Editor configuration
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+# Package-lock and other lock files to ignore if user prefers, but typically lock files are checked in.
+# We will check in package-lock.json since it defines exact dependency versions.
+
+# Maven local files
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar.lastUpdated

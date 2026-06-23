@@ -1,0 +1,67 @@
+/* ===== Admin Orders View ===== */
+.admin-orders-view {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.view-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-header-row h1 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--color-neutral-900);
+}
+
+.view-header-row p {
+  font-size: 0.85rem;
+  color: var(--color-neutral-400);
+  margin-top: 0.2rem;
+}
+
+.toolbar-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: white;
+  padding: 8px 16px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--color-neutral-200);
+  color: var(--color-neutral-500);
+}
+
+.customer-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.customer-cell span {
+  font-size: 0.75rem;
+  color: var(--color-neutral-400);
+}
+
+/* Inline update form */
+.order-status-update-form {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-inline-select {
+  width: 140px !important;
+  font-size: 0.8rem !important;
+  padding: 4px 8px !important;
+  height: 32px !important;
+}
+
+.note-inline-input {
+  width: 150px !important;
+  font-size: 0.8rem !important;
+  padding: 4px 8px !important;
+  height: 32px !important;
+}

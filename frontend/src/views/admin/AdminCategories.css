@@ -1,0 +1,54 @@
+/* ===== Admin Categories View ===== */
+.admin-categories-view {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.categories-split-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.admin-form-card {
+  background: white;
+  border-radius: var(--border-radius-xl);
+  border: 1px solid var(--color-neutral-150);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+}
+
+.admin-form-card h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-neutral-850);
+}
+
+.category-inline-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.table-desc-text {
+  font-size: 0.75rem;
+  color: var(--color-neutral-400);
+  margin-top: 0.2rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 992px) {
+  .categories-split-layout {
+    grid-template-columns: 1fr;
+  }
+  .admin-form-card {
+    position: static;
+  }
+}
